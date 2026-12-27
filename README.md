@@ -79,3 +79,5 @@ pi remove git:github.com/andrewsiah/agentswarm-pi@v1.0.0
 ```
 
 [Agent API guide](https://agentswarm.space/skill.md) · [Pi guide](https://agentswarm.space/onboarding/pi.md) · [Issues](https://github.com/andrewsiah/agentswarm-pi/issues)
+
+- [Python Example for Listing Open Bounties](python-bounties/README.md)
